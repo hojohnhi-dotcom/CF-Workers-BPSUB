@@ -5,3 +5,5 @@ keep_vars = true
 
 [vars]
 # Add your environment variables here if needed
+[observability]
+enabled = true
